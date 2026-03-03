@@ -1,0 +1,24 @@
+<nav class="navbar">
+    <div class="nav-container">
+        <div class="logo">
+            <h1>E-Shop Angular</h1>
+        </div>
+
+        <div class="search-container">
+            <input type="text" placeholder="Search products..." [(ngModel)]="searchTerm" (input)="onSearchChange()"
+                class="search-input" />
+            <button class="search-btn">
+                <span>🔍</span>
+            </button>
+        </div>
+
+        <div class="cart-container">
+            <button class="cart-btn" (click)="onToggleCart()">
+                <span>🛒 Cart</span>
+                <span class="cart-badge" *ngIf="cartService.cartCount() > 0">
+                    {{ cartService.cartCount() }}
+                </span>
+            </button>
+        </div>
+    </div>
+</nav>

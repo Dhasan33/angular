@@ -1,0 +1,37 @@
+.product-grid {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-card {
+    border: 1px solid gray;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.product-image {
+    margin-right: 15px;
+}
+
+.product-image img {
+    width: 100px;
+    height: 100px;
+}
+
+.product-info {
+    flex: 1;
+}
+
+.description {
+    margin-bottom: 10px;
+}
+
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+}
+
+.price {
+    font-weight: bold;
+}
